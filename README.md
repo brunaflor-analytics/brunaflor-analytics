@@ -1,6 +1,6 @@
 # Olá, eu sou a Bruna Flor 👋
 
-Analista de BI Pleno II (transição para Analista de Dados Pleno II em 2027), responsável única pela área de dados de uma rede de varejo com 18 lojas. Minha trajetória mistura Psicologia e RH com dados, automação e, agora, Segurança da Informação — em curso na FATEC São Caetano do Sul.
+Analista de BI Pleno II, responsável única pela área de dados de uma rede de varejo com 18 lojas. Minha trajetória mistura Psicologia e RH com dados, automação e, agora, Segurança da Informação — em curso na FATEC São Caetano do Sul.
 
 ## O que eu faço
 
@@ -11,6 +11,8 @@ Analista de BI Pleno II (transição para Analista de Dados Pleno II em 2027), r
 
 ## Projetos
 
+- **[Restituição de ICMS-ST](https://github.com/brunaflor-analytics/icms-st-restituicao)** — pipeline que cruza estoque com XMLs de NF-e para calcular restituição de ICMS-ST por loja e por nota; viabilizou aproximadamente R$ 2 milhões, com execução em menos de 5 minutos e simulação com dados sintéticos.
+- **[Validação de folha e comissões](https://github.com/brunaflor-analytics/validacao-folha-comissoes)** — conciliação de folha com vendas que recalcula comissão, prêmio e DSR colaborador a colaborador e quantifica divergências; identificou gap de impacto de seis dígitos em 2026.
 - **[MANU](https://github.com/brunaflor-analytics/manu)** — aplicativo Windows que grava a execução de uma rotina e gera o manual operacional passo a passo, com privacidade por design: allowlist de aplicativos/domínios, bloqueio de campos de senha, mascaramento de dados sensíveis com OCR local e revisão humana antes de exportar.
 
 ## Stack
